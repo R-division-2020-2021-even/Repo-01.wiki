@@ -15,6 +15,8 @@ NH industry needs automatic moulding machine which can give different shapes and
 |8.|What could be the cost of one machine?|Within 5000 rupees| Constraint|
 |9.|Any special feature that you would want in the machine?|The machine should give an alert when the input material gets over| Function|
 |10.|Anything else that you would like to add?|Yes, the machine should be easy to handle with| Function|
+
+
 What is a Moulding?
 
 Molding or moulding is the process of manufacturing by shaping liquid or pliable raw material using a rigid frame called a mold or matrix. ... The liquid hardens or sets inside the mold, adopting its shape. A mold is a counterpart to a cast.
