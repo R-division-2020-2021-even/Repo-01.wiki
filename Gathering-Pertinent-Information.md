@@ -1,8 +1,8 @@
-## ### What is a Moulding?
+## What is a Moulding?
 
 Molding or moulding is the process of manufacturing by shaping liquid or pliable raw material using a rigid frame called a mold or matrix. ... The liquid hardens or sets inside the mold, adopting its shape. A mold is a counterpart to a cast.
 
-## ### Types of Moulding:
+## Types of Moulding:
 
 Plastic moulding is the process of pouring liquid plastic into a certain container or mould so that it hardens in that customized shape. ... These 5 types are extrusion moulding, compression moulding, blow moulding, injection moulding and rotational moulding.
 
