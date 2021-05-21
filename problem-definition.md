@@ -19,6 +19,7 @@ NH industry needs automatic moulding machine which can give different shapes and
 |12.|Anything else that you would like to add?|Yes, the machine should be easy to handle with and should be eco-friendly| Function|
 |13.|Would you like to know the time remaining for each mould when the machine is working?| Yes | Function |
 
+
 ## Basic Survey and requirements:
 |S.no.| Observation from survey list | Requirements |
 |-----|------------------------------|--------------|
@@ -36,13 +37,15 @@ NH industry needs automatic moulding machine which can give different shapes and
 |3.|Machine should be automatic|
 |4.|Machine should be carried around with ease|
 
-## Identified Constraints:
+
+## Identify Constraints:
 |S.no.| Constraints |
 |-----|-------------|
 |1.|Maximum size of machine should be 2.5ft * 2.5ft * 2.5ft|
 |2.|Time taken for one mould is 5 minutes|
 |3.|Weight of the machine should be lesser than 3kg|
 |4.|Cost of one machine should not exceed 5000 rupees|
+
 
 ## Establish Functions:
 |S.no.| Functions |
