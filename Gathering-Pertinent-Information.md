@@ -29,4 +29,9 @@ The complete set of equipment includes the feeding system, plastic extrusion and
 
 The extrusion plasticization system of plastic pallet production line is plasticizing the plastic raw materials. The plasticized raw materials enter the storage system for storage, and then pass the quantitative system to accurately supply the mold raw materials according to the required amount of the product. And then the high-pressure plastic pallet pressing machine press to form plastic pallets. And finally, the plastic pallet is taken out by the taking-out device. The whole process is fully automated, without manual operation, and the product quality is stable.
 
+## Challenge:
+
+Relying solely on in-line filters in plastic moulding machine is a high risk strategy. In doing so, the hydraulic system risks being subjected to many particles in varying size that can lead to expensive downtime, loss of efficiency in production output and lower quality products. If the oil in the hydraulic system is not clean, then you risk extra wear on the hydraulic components and unplanned breakdowns in production. If you do not keep the oil free from oxidation residues, then you risk much shorter lifetime of the oil and sticking valves during start-up. All lead to increased downtime and higher cost of operation. 
+
+
 
