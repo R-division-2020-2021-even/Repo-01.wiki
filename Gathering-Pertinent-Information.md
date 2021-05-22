@@ -25,4 +25,8 @@ Injection moulding is a manufacturing process for producing parts by injecting m
 
 The complete set of equipment includes the feeding system, plastic extrusion and plasticization system, storage quantitative system, hydraulic plastic pallet pressing machine, cooling system, and taking-out device.
 
+## Process of Plastic Pallet Production:
+
+The extrusion plasticization system of plastic pallet production line is plasticizing the plastic raw materials. The plasticized raw materials enter the storage system for storage, and then pass the quantitative system to accurately supply the mold raw materials according to the required amount of the product. And then the high-pressure plastic pallet pressing machine press to form plastic pallets. And finally, the plastic pallet is taken out by the taking-out device. The whole process is fully automated, without manual operation, and the product quality is stable.
+
 
