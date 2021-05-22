@@ -43,3 +43,9 @@ The dosing systems used in these processes are fitted with in-line degassing dev
 SCHÜTZ has a long tradition in the development and production of lightweight materials and fibre composite components. As a technology enterprise, SCHÜTZ’s core competence lies in processing metal and plastic. At headquarters in Selters and all the global sites of the international SCHÜTZ Group, are committed to the development, production and sale of innovative products and patented manufacturing methods.)
 
 
+
+
+<a href="https://www.researchgate.net/figure/Simple-schematic-of-injection-molding-machine_fig1_236836771"><img src="https://www.researchgate.net/profile/Tomaz-Kek/publication/236836771/figure/fig1/AS:299558807588872@1448431793861/Simple-schematic-of-injection-molding-machine.png" alt="Simple schematic of injection molding machine."/></a>
+                                           
+
+
