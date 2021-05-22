@@ -33,6 +33,12 @@ The complete set of equipment includes the feeding system, plastic extrusion and
 
 The extrusion plasticization system of plastic pallet production line is plasticizing the plastic raw materials. The plasticized raw materials enter the storage system for storage, and then pass the quantitative system to accurately supply the mold raw materials according to the required amount of the product. And then the high-pressure plastic pallet pressing machine press to form plastic pallets. And finally, the plastic pallet is taken out by the taking-out device. The whole process is fully automated, without manual operation, and the product quality is stable.
 
+## MOULD CONSTRUCTION
+
+SCHÜTZ COMPOSITES produces moulds ranging from RTM or die-cast parts measuring only a few millimetres through to rotor blades of up to 75 metres in length. Each individual design corresponds to the relevant application.
+Small mould formats are manufactured directly out of metal or plastic as “direct tooling” solutions, while tools for large components are produced from fibre-reinforced composite materials. We utilise the very highest standards of vacuum-infusion technology for these processes with the aid of VAP technology. The use of laser projection technology in combination with our own pre-cut fibre parts enables us to work quickly and very precisely.
+The dosing systems used in these processes are fitted with in-line degassing devices and technologies for the redundant and continuous monitoring of the mixing ratios. Moulds can be heated according to customer specifications using electrical or water-heated systems with an output of up to 2 kW/m2. Additionally, we offer mould-cooling systems for GFK moulds which can achieve cooling rates of up to 0.7 K/min after tempering.
+
 
 
 
