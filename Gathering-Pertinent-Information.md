@@ -40,6 +40,6 @@ Small mould formats are manufactured directly out of metal or plastic as “dire
 The dosing systems used in these processes are fitted with in-line degassing devices and technologies for the redundant and continuous monitoring of the mixing ratios. Moulds can be heated according to customer specifications using electrical or water-heated systems with an output of up to 2 kW/m2. Additionally, we offer mould-cooling systems for GFK moulds which can achieve cooling rates of up to 0.7 K/min after tempering.
 
 (** SCHÜTZ COMPOSITES:
-As a technology enterprise, SCHÜTZ’s core competence lies in processing metal and plastic. At our headquarters in Selters and all the global sites of the international SCHÜTZ Group, we are committed to the development, production and sale of innovative products and patented manufacturing methods.)
+SCHÜTZ has a long tradition in the development and production of lightweight materials and fibre composite components. As a technology enterprise, SCHÜTZ’s core competence lies in processing metal and plastic. At headquarters in Selters and all the global sites of the international SCHÜTZ Group, are committed to the development, production and sale of innovative products and patented manufacturing methods.)
 
 
