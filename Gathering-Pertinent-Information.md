@@ -21,6 +21,10 @@ Injection moulding is a manufacturing process for producing parts by injecting m
 
  Injection molding machines consist of a barrel and reciprocating screw assembly, an injection nozzle, and a hydraulic motor that feeds the molten plastic mix into a mold. The molding machines then transport the molten material as it progresses through the feeding, compressing, degassing, melting, injection, and packing stages. Modern molding machines are controlled by computer systems that act upon information from sensors to control each action of the molding equipment, and to ensure consistent output and quality.
 
+## Challenge:
+
+Relying solely on in-line filters in plastic moulding machine is a high risk strategy. In doing so, the hydraulic system risks being subjected to many particles in varying size that can lead to expensive downtime, loss of efficiency in production output and lower quality products. If the oil in the hydraulic system is not clean, then you risk extra wear on the hydraulic components and unplanned breakdowns in production. If you do not keep the oil free from oxidation residues, then you risk much shorter lifetime of the oil and sticking valves during start-up. All lead to increased downtime and higher cost of operation. 
+
 ## Equipmints:
 
 The complete set of equipment includes the feeding system, plastic extrusion and plasticization system, storage quantitative system, hydraulic plastic pallet pressing machine, cooling system, and taking-out device.
@@ -29,9 +33,7 @@ The complete set of equipment includes the feeding system, plastic extrusion and
 
 The extrusion plasticization system of plastic pallet production line is plasticizing the plastic raw materials. The plasticized raw materials enter the storage system for storage, and then pass the quantitative system to accurately supply the mold raw materials according to the required amount of the product. And then the high-pressure plastic pallet pressing machine press to form plastic pallets. And finally, the plastic pallet is taken out by the taking-out device. The whole process is fully automated, without manual operation, and the product quality is stable.
 
-## Challenge:
 
-Relying solely on in-line filters in plastic moulding machine is a high risk strategy. In doing so, the hydraulic system risks being subjected to many particles in varying size that can lead to expensive downtime, loss of efficiency in production output and lower quality products. If the oil in the hydraulic system is not clean, then you risk extra wear on the hydraulic components and unplanned breakdowns in production. If you do not keep the oil free from oxidation residues, then you risk much shorter lifetime of the oil and sticking valves during start-up. All lead to increased downtime and higher cost of operation. 
 
 
 
