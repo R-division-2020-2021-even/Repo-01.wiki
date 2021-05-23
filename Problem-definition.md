@@ -37,6 +37,9 @@ NH industry needs automatic moulding machine which can give different shapes and
 |3.|Machine should be automatic|
 |4.|Machine should be carried around with ease|
 
+NH industry needs automatic moulding machine, which can give different shapes and structures, with plastic as input material, is portable, automatic and should be carried around with ease.
+
+
 
 ## Identify Constraints:
 |S.no.| Constraints |
@@ -46,6 +49,9 @@ NH industry needs automatic moulding machine which can give different shapes and
 |3.|Weight of the machine should be lesser than 3kg|
 |4.|Cost of one machine should not exceed 5000 rupees|
 
+NH industry needs automatic moulding machine, which can give different shapes and structures, with plastic as input material, is portable, automatic and should be carried around with ease. The machine should not exceed the size of 2.5ft * 2.5ft * 2.5ft and a weight of 3 kg , it should take 5 minutes for one mould and  it's cost should not exceed 5000 rupees.
+
+
 
 ## Establish Functions:
 |S.no.| Functions |
@@ -54,6 +60,8 @@ NH industry needs automatic moulding machine which can give different shapes and
 |2.|Machine should be easy to handle with|
 |3.|Eco-friendly machine|
 |4.|Should have a timer installed|
+
+NH industry needs automatic moulding machine, which can give different shapes and structures, with plastic as input material, is portable, automatic and should be carried around with ease. The machine should not exceed the size of 2.5ft * 2.5ft * 2.5ft and a weight of 3 kg , it should take 5 minutes for one mould and  it's cost should not exceed 5000 rupees. The moulding machine should give an alert when the input material gets over, should be eco-friendly and easy to handle with and also it should have a timer installed on it.
 
 
 
