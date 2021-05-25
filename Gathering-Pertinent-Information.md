@@ -20,7 +20,8 @@ Injection moulding is a manufacturing process for producing parts by injecting m
 ## Plastic Injection Moulding Machine:
 
 Plastic injection molding or injection molding Machine is to make require shape by using mould include high pressurized Melton Plastic metal. The melton plastic may be as thermoplastic Material and inject to image cavity part (Mould or Die) to take small time and product released by using ejector pin.
-          Injection molding machines consist of a barrel and reciprocating screw assembly, an injection nozzle, and a hydraulic motor that feeds the molten plastic mix into a mold. The molding machines then transport the molten material as it progresses through the feeding, compressing, degassing, melting, injection, and packing stages. Modern molding machines are controlled by computer systems that act upon information from sensors to control each action of the molding equipment, and to ensure consistent output and quality.
+         
+ Injection molding machines consist of a barrel and reciprocating screw assembly, an injection nozzle, and a hydraulic motor that feeds the molten plastic mix into a mold. The molding machines then transport the molten material as it progresses through the feeding, compressing, degassing, melting, injection, and packing stages. Modern molding machines are controlled by computer systems that act upon information from sensors to control each action of the molding equipment, and to ensure consistent output and quality.
 
 ## Challenge:
 
