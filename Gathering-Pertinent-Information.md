@@ -41,6 +41,10 @@ Relying solely on in-line filters in plastic moulding machine is a high risk str
 
 The complete set of equipment includes the feeding system, plastic extrusion and plasticization system, storage quantitative system, hydraulic plastic pallet pressing machine, cooling system, and taking-out device.
 
+## Plastic Injection Molding Process: 
+
+The Melton metal are polystyrene, nylon, polypropylene and polythene in this process. The material stored in Hopper Part and passed to Archimedes Screw. Now Screw Part is Rotate by using electric Motor or Hydraulic Drive. The Metals are heated by using Heater Bands to raise the minimum temperature at 150°C and Maximum temperature at 370°C. So The Solid Metal will be converted to Melton Metal (heated material  is called thermoplastics) . The Archimedes Screw continuously rotated together then Melton metal pressure to be increased and send to Mould Section Process. The Mould Part having two part, one is fixed another one is movable. The metal insert in this image cavity (Required shape of the product) and cool the product to take small time. After the product released by using ejector pin. Repeat the process Continuously to increase the mass production for same shape. The Various Shape of product to change the Mould (die) shape.
+
 ## Process of Plastic Pallet Production:
 
 The extrusion plasticization system of plastic pallet production line is plasticizing the plastic raw materials. The plasticized raw materials enter the storage system for storage, and then pass the quantitative system to accurately supply the mold raw materials according to the required amount of the product. And then the high-pressure plastic pallet pressing machine press to form plastic pallets. And finally, the plastic pallet is taken out by the taking-out device. The whole process is fully automated, without manual operation, and the product quality is stable.
