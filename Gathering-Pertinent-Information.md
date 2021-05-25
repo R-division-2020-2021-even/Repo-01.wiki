@@ -23,6 +23,16 @@ Plastic injection molding or injection molding Machine is to make require shape 
          
  Injection molding machines consist of a barrel and reciprocating screw assembly, an injection nozzle, and a hydraulic motor that feeds the molten plastic mix into a mold. The molding machines then transport the molten material as it progresses through the feeding, compressing, degassing, melting, injection, and packing stages. Modern molding machines are controlled by computer systems that act upon information from sensors to control each action of the molding equipment, and to ensure consistent output and quality.
 
+## Main Parts in Injection Molding Machine:
+
+The following Parts in Injection Moulding Machine. They are
+* Melton Metal (thermoplastic such as polystyrene, nylon, polypropylene and polythene)
+* Hopper (moulding material load)
+* Heater Bands or Heating Parts (To raise Temperature 150°C to 370°C.)
+* Archimedes Screw (Rotate and make pressurized melton mental and pass to mould process)
+* Fixed Mould Tool (not Movable)
+* Moving Platern (Movable Part)
+
 ## Challenge:
 
 Relying solely on in-line filters in plastic moulding machine is a high risk strategy. In doing so, the hydraulic system risks being subjected to many particles in varying size that can lead to expensive downtime, loss of efficiency in production output and lower quality products. If the oil in the hydraulic system is not clean, then you risk extra wear on the hydraulic components and unplanned breakdowns in production. If you do not keep the oil free from oxidation residues, then you risk much shorter lifetime of the oil and sticking valves during start-up. All lead to increased downtime and higher cost of operation. 
