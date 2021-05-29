@@ -27,6 +27,7 @@ Molding or moulding is the process of manufacturing by shaping liquid or pliable
 
 
 
-![](https://mechanicalenotes.com/wp-content/uploads/2020/05/Compressionmolding-process.png)    
+![](https://mechanicalenotes.com/wp-content/uploads/2020/05/Compressionmolding-process.png) 
+![](https://tse3.mm.bing.net/th?id=OIP.qaZHbXkHOSoOsGsvIJBUIAHaD-&pid=Api&P=0&w=300&h=300)   
                                      
 
