@@ -12,6 +12,7 @@ Molding or moulding is the process of manufacturing by shaping liquid or pliable
 
 ##  INJECTION MOULDING MACHINE
 
+
 |SI.No|Electronics components| Mechanical components | Mechanism/working Principle Identified | Links |
 |-----|----------------------|-----------------------|----------------------------------------|-------|
 |1.| Heaters, Thermocouple, Split Mould/Cooling channels |Ring plunger, Injection Unit, Clamp unit, Nozzle, Hydraulic system, Hopper | The injection moulding process involves heating & injecting plastic material under pressure into a closed metal mould tool. The molten plastic cools & hardens into the shape inside the mould tool, which then opens to allow the mouldings to be ejected or removed for inspection, delivery or for secondary operations.  It's working principle is similar to that of a syringe used for injection. It uses the thrust of the screw (or plunger) to inject the plasticized plastic in the molten state (that is, the viscous fluid state) into the closed mould cavity.  | https://www.ssmachinery.com, https://learnmechanical.com|       
