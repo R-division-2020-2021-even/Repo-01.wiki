@@ -25,7 +25,7 @@ Molding or moulding is the process of manufacturing by shaping liquid or pliable
 
 |SI.No|Electronics components| Mechanical components | Mechanism/working Principle Identified | Links |
 |-----|----------------------|-----------------------|----------------------------------------|-------| 
-
+|1|1.AC Motor 2.Control oanel 3.Heat sensor 4.Flow controle unit|1.Extraction pin 2.Guide pins 3.Insulating plates 4.Hydrolic ram and cylinder|-----|---|
 
 
 ![](https://mechanicalenotes.com/wp-content/uploads/2020/05/Compressionmolding-process.png) 
