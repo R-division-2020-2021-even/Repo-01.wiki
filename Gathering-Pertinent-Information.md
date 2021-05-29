@@ -24,4 +24,3 @@ Molding or moulding is the process of manufacturing by shaping liquid or pliable
 |SI.No| Machine type |Electronics components| Mechanical components | Mechanism/working Principle Identified | Links |
 |-----|--------------|----------------------|-----------------------|----------------------------------------|-------|                                           
 
-
