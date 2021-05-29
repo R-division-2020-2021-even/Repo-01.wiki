@@ -25,7 +25,7 @@ Molding or moulding is the process of manufacturing by shaping liquid or pliable
 
 |SI.No|Electronics components| Mechanical components | Mechanism/working Principle Identified | Links |
 |-----|----------------------|-----------------------|----------------------------------------|-------| 
-|1|1.AC Motor 2.Control oanel 3.Heat sensor 4.Flow controle unit|1.Extraction pin 2.Guide pins 3.Insulating plates 4.Hydrolic ram and cylinder|-----|---|
+|1|1.AC Motor 2.Control panel 3.Heat sensor 4.Flow controle unit|1.Extraction pin 2.Guide pins 3.Insulating plates 4.Hydrolic ram and cylinder|The charge is placed between two steel plates and is heated and cured under pressure. This technique produces components with a high quality surface finish and also has short cycle time, making it ideal for process where a high throughput is required. The compression moulding press is made up of two plates, removable moulds consisting of two or more plates or inserts, and hydraulic rams. An uncured rubber pre-form of a specific shape and weight is placed between the plates. Depending on the part being moulded, the pre-form can be a rubber blank, a strip of rubber, or a sheet of rubber. Once the mould is closed, heat and pressure is applied to the rubber, forcing the material into the mould’s cavity. Excess material which flows into the flash and tear trim gates must later be trimmed to complete the finished part.|---|
 
 
 ![](https://mechanicalenotes.com/wp-content/uploads/2020/05/Compressionmolding-process.png) 
