@@ -18,7 +18,7 @@ Molding or moulding is the process of manufacturing by shaping liquid or pliable
 
  <a href="https://www.researchgate.net/figure/Simple-schematic-of-injection-molding-machine_fig1_236836771"><img src="https://www.researchgate.net/profile/Tomaz-Kek/publication/236836771/figure/fig1/AS:299558807588872@1448431793861/Simple-schematic-of-injection-molding-machine.png" alt="Simple schematic of injection molding machine."/></a>
 
-![](https://tse3.mm.bing.net/th?id=OIP.qaZHbXkHOSoOsGsvIJBUIAHaD-&pid=Api&P=0&w=300&h=300)
+![Structure](![](https://tse3.mm.bing.net/th?id=OIP.qaZHbXkHOSoOsGsvIJBUIAHaD-&pid=Api&P=0&w=300&h=300))
 
 ##  Compression moulding machine
 
