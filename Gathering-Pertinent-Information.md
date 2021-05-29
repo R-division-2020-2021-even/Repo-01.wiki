@@ -10,7 +10,7 @@ Molding or moulding is the process of manufacturing by shaping liquid or pliable
 * Sand slinger moulding machine
 
 
-### INJECTION MOULDING MACHINE
+##  INJECTION MOULDING MACHINE
 
 |S.no.| Machine type |Electronics components| Mechanical components | Mechanism/working Principle Identified | Links |
 |-----|--------------|----------------------|-----------------------|----------------------------------------|-------|
