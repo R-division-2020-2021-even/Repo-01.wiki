@@ -9,3 +9,4 @@
 ## Servo motor (clamping unit):
 ![](https://i.postimg.cc/d0bDWq83/Servo-motor.png)
 
+![](https://i.postimg.cc/KYHFPVZL/Final-crcuit.png)
