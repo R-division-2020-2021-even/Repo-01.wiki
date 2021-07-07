@@ -8,5 +8,5 @@
 ![](https://i.postimg.cc/XVL2rssD/DC-motor.png)
 ## Servo motor (clamping unit):
 ![](https://i.postimg.cc/d0bDWq83/Servo-motor.png)
-
+# Final Circuit:
 ![](https://i.postimg.cc/KYHFPVZL/Final-crcuit.png)
