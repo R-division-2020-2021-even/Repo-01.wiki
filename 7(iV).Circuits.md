@@ -9,4 +9,4 @@
 ## Servo motor (clamping unit):
 ![](https://i.postimg.cc/d0bDWq83/Servo-motor.png)
 # Final Circuit:
-![](https://i.postimg.cc/pdN60dXb/Final-circuit.jpg)
+![](https://i.postimg.cc/fT92qbwf/Final-circuit.png)
