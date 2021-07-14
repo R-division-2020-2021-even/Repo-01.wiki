@@ -4,8 +4,8 @@ Motors used
 * Servo motor
 
 ## Torque calculation
-![](https://i.postimg.cc/tgpzcYmg/MSBS1.png)
+![](https://i.postimg.cc/fTRBJCsh/MSBS1.png)
 
-![](https://i.postimg.cc/k4FD3WYj/MSBS2.png)
+![](https://i.postimg.cc/d0r9zS2G/MSBS2.png)
 
-![](https://i.postimg.cc/rFpGjpK6/MSBS3.png)
+![](https://i.postimg.cc/3xRmTrGX/MSBS3.png)
