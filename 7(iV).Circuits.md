@@ -1,5 +1,5 @@
 ## Indication:
-![](https://i.postimg.cc/L8cQLFNM/PIR-sensor.jpg)
+![](https://i.postimg.cc/GtHjwtmG/circut-1.jpg)
 
 ## Induction Heating System (with temperature sensor to detect overheating):
 
